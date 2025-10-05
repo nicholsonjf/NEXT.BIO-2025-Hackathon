@@ -39,11 +39,11 @@ Here's the accounts,  we recommend and can help support during the hackathon.
 
 [This Reddit post](https://www.reddit.com/r/ClaudeAI/comments/1kivv0w/the_ultimate_vibe_coding_guide/) describes intermediate and advanced techniques that will help you stay productive when vibe coding. Each of the best practices below are explained in detail in the post.
 
-* Define Your Vision Clearly
-* Plan Your UI/UX First
-  * Tip: use your Lovable Pro Plan to build a UI, then copy that code into a local project in VSCode
-* Master Git & GitHub
-* Choose a Popular Tech Stack
-* Craft Detailed Prompts
-* Break Down Complex Features
-* Manage Chat Context Wisely
+* [ ] Define Your Vision Clearly
+* [ ] Plan Your UI/UX First
+  * [ ] Tip: use your Lovable Pro Plan to build a UI, then copy that code into a local project in VSCode
+* [ ] Master Git & GitHub
+* [ ] Choose a Popular Tech Stack
+* [ ] Craft Detailed Prompts
+* [ ] Break Down Complex Features
+* [ ] Manage Chat Context Wisely
